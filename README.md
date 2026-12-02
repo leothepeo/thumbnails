@@ -2,7 +2,7 @@
 
 Most recent thumbnail (click to enlarge):
 <br>
-<a href="https://github.com/leothepeo/thumbnails/blob/main/2026/11/2026-11-30-22-19-59-877large.png"><img src="https://github.com/leothepeo/thumbnails/blob/main/2026/11/2026-11-30-22-19-59-877large.png?raw=true" height="200"></a>
+<a href="https://github.com/leothepeo/thumbnails/blob/main/2026/12/2026-12-01-22-30-41-461large.png"><img src="https://github.com/leothepeo/thumbnails/blob/main/2026/12/2026-12-01-22-30-41-461large.png?raw=true" height="200"></a>
 
 This repository contains every YouTube thumbnail on the [@leothepeo](https://www.youtube.com/@leothepeo) YouTube channel since August 7th of 2019.
 
